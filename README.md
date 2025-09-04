@@ -4,11 +4,10 @@ A robust vanilla JavaScript web app that generates random words from a predefine
 
 ## Features
 
-- Generate a list of random words from the corpus in `orchard-street-long.js`.
+- Generate a list of random words from the corpus in `orchard-street-long.js` (from [Orchard Street Wordlists project](https://github.com/sts10/orchard-street-wordlists)).
 - Customize the number of words (1-1000) with real-time validation.
 - Choose a custom separator (e.g., comma, space, newline using `\n`).
 - Option to force unique words with duplicate prevention.
-- Display the size of the word corpus with error handling.
 - Copy the generated list to the clipboard with fallback support.
 - Clear output functionality.
 - Keyboard shortcuts (Enter to generate).
@@ -38,7 +37,7 @@ A robust vanilla JavaScript web app that generates random words from a predefine
 
 ## Notes
 
-- The word corpus is large; the app efficiently handles it without loading the entire file into memory unnecessarily.
+- The word corpus contains 17,576 carefully selected words; the app efficiently handles it without loading the entire file into memory unnecessarily.
 - For unique words, the number requested cannot exceed the corpus size.
 - The app uses cryptographically secure random numbers when available for better randomness.
 - Fallback to standard Math.random() if crypto API is not available.
