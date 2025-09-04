@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Random Word List Generator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Random Word List Generator</h1>
+      <div class="form-group">
+        <label for="num-words">Number of words (1-1000):</label>
+        <input
+          type="number"
+          id="num-words"
+          min="1"
+          max="1000"
+          value="10"
+          aria-describedby="num-words-help"
+        />
+        <span id="num-words-help" class="sr-only"
+          >Enter a number between 1 and 1000</span
+        >
+      </div>
+      <div class="form-group">
+        <label for="separator">Separator (use \n for newline):</label>
+        <input
+          type="text"
+          id="separator"
+          value=", "
+          placeholder="e.g., , (comma), space, or \n for newline"
+          aria-describedby="separator-help"
+        />
+        <span id="separator-help" class="sr-only"
+          >Type the separator for words, use \n for newlines</span
+        >
+      </div>
+      <div class="form-group checkbox-group">
+        <input type="checkbox" id="unique" aria-describedby="unique-help" />
+        <label for="unique">Force unique words</label>
+        <span id="unique-help" class="sr-only"
+          >Check to ensure no duplicate words in the output</span
+        >
+      </div>
+      <button id="generate" aria-label="Generate random words">
+        Generate Words
+      </button>
+      <button id="clear" aria-label="Clear the output">Clear</button>
+      <div class="output">
+        <div class="form-group">
+          <label for="output">Generated Words:</label>
+          <textarea
+            id="output"
+            rows="10"
+            readonly
+            aria-label="Generated words output"
+          ></textarea>
+        </div>
+        <button id="copy" aria-label="Copy output to clipboard">
+          Copy to Clipboard
+        </button>
+      </div>
+      <p class="source">
+        Word list from
+        <a
+          href="https://github.com/sts10/orchard-street-wordlists"
+          target="_blank"
+          >Orchard Street Wordlists</a
+        >
+        (<span id="corpus-size">17,576 words / 2<sup>14.1</sup></span>
+        words)
+      </p>
+      <footer>
+        <p>
+          <a
+            href="https://github.com/andygock/random-word-list-generator"
+            target="_blank"
+            >View on GitHub</a
+          >
+        </p>
+      </footer>
+    </div>
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
