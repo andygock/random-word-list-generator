@@ -40,27 +40,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const toast = document.createElement("div");
   toast.id = "toast";
 
-  // Position the toast at the bottom center of the screen
-  toast.style.position = "fixed";
-  toast.style.bottom = "20px";
-  toast.style.left = "50%";
-  toast.style.transform = "translateX(-50%) translateY(20px)";
-
-  // Style the toast appearance
-  toast.style.backgroundColor = "#333";
-  toast.style.color = "white";
-  toast.style.padding = "12px 20px";
-  toast.style.borderRadius = "4px";
-  toast.style.fontSize = "14px";
-  toast.style.zIndex = "1000";
-  toast.style.opacity = "0";
-  toast.style.transition = "opacity 0.3s ease, transform 0.3s ease";
-  toast.style.pointerEvents = "none";
-  toast.style.maxWidth = "80%";
-  toast.style.textAlign = "center";
-  toast.style.boxShadow = "0 2px 10px rgba(0, 0, 0, 0.2)";
-  toast.style.wordWrap = "break-word";
-
   // Add the toast to the document body
   document.body.appendChild(toast);
 
