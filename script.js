@@ -112,6 +112,18 @@ document.addEventListener("DOMContentLoaded", () => {
     separatorInput.value = " ";
   }
 
+  // Retrieve stored values from localStorage on page load
+  const storedNumWords = localStorage.getItem("numWords");
+  const storedSeparator = localStorage.getItem("separator");
+
+  // Set the input fields with stored values if they exist
+  if (storedNumWords && !isNaN(parseInt(storedNumWords))) {
+    numWordsInput.value = storedNumWords;
+  }
+  if (storedSeparator) {
+    separatorInput.value = storedSeparator;
+  }
+
   /**
    * Generate a cryptographically secure random integer
    * Falls back to Math.random() if crypto API is not available
@@ -179,6 +191,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Join the selected words with the chosen separator and display in textarea
     outputTextarea.value = selected.join(sep);
+
+    // Store the current values in localStorage
+    localStorage.setItem("numWords", numWordsInput.value);
+    localStorage.setItem("separator", separatorInput.value);
 
     // Show success message with word count
     showToast(`Generated ${num} word${num > 1 ? "s" : ""} successfully!`);
